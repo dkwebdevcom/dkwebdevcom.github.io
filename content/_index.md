@@ -1,13 +1,16 @@
 ---
-title: "Pogotowie Kanalizacyjne Wrocław"
-description: "Profesjonalne pogotowie kanalizacyjne we Wrocławiu. Udrażnianie i czyszczenie kanalizacji 24/7. Szybka reakcja, gwarancja na usługi."
-featureImage: "/images/hero.jpeg"
+featureImage: /images/hero.jpeg
 slug: ""
 date: 2023-01-01
+title: Pogotowie Kanalizacyjne Wrocław
+description: >-
+  Profesjonalne pogotowie kanalizacyjne we Wrocławiu. Udrażnianie i czyszczenie
+  kanalizacji 24/7. Szybka reakcja, gwarancja na usługi
+keywords: >-
+  pogotowie kanalizacyjne, udrażnianie kanalizacji, czyszczenie kanalizacji,
+  wrocław
 draft: false
-keywords: "pogotowie kanalizacyjne, udrażnianie kanalizacji, czyszczenie kanalizacji, wrocław"
 ---
-
 ## Profesjonalne Pogotowie Kanalizacyjne Wrocław
 
 Witam na stronie profesjonalnego pogotowia kanalizacyjnego. Zajmujemy się **szybkim i skutecznym udrażnianiem oraz czyszczeniem kanalizacji**.
