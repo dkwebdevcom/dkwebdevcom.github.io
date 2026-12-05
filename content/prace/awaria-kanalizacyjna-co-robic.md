@@ -1,12 +1,20 @@
 ---
-title: "Awaria Kanalizacyjna - Co Robić? Praktyczny Plan Działania"
-description: "Krok po kroku co robić w przypadku awarii kanalizacyjnej. Pierwsza pomoc i kiedy wezwać specjalistę."
+title: Awaria Kanalizacyjna - co robić? Praktyczny Plan Działania
 date: 2026-05-06
 draft: false
-tags: ["awaria", "kryzysy", "działania-awaryjne", "bezpieczeństwo"]
-keywords: "awaria kanalizacyjna, co robić, pierwsza pomoc, pogotowie kanalizacyjne, działania awaryjne"
+description: >-
+  Krok po kroku co robić w przypadku awarii kanalizacyjnej. Pierwsza pomoc i
+  kiedy wezwać specjalistę.
+tags:
+  - awaria
+  - kryzysy
+  - działania-awaryjne
+  - bezpieczeństwo
+categories: []
+keywords: >-
+  awaria kanalizacyjna, co robić, pierwsza pomoc, pogotowie kanalizacyjne,
+  działania awaryjne
 ---
-
 ## Awaria Kanalizacyjna - Praktyczny Przewodnik
 
 Awaria kanalizacyjna to stres, ale wiedząc co robić, możesz zminimalizować szkody. Oto praktyczny plan.
